@@ -18,49 +18,31 @@ public class JoreNoe : Developer
 }
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1500&color=8B5CF6&vCenter=true&width=500&lines=%F0%9F%9A%80+JoreNoe+%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7%E7%AE%B1" alt="JoreNoe 开发工具箱" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3" width="100%" alt="" />
 
-<table>
+<h2 align="center">🚀 JoreNoe 开发工具箱</h2>
+
+<table width="100%">
 <tr>
-<td width="33%" valign="top">
-
-### 🧰 JoreNoe
-
-个人 .NET Core 开发工具包
-
-[![NuGet](https://img.shields.io/nuget/v/JoreNoe?style=flat-square&logo=nuget&label=NuGet)](https://www.nuget.org/packages/JoreNoe/)
-[![Downloads](https://img.shields.io/nuget/dt/JoreNoe?style=flat-square&label=Downloads)](https://www.nuget.org/packages/JoreNoe/)
-
-📖 [**查看使用文档 →**](https://jorenoe.gitbook.io/jorenoe-docs)
-
-</td>
-<td width="33%" valign="top">
-
-### 🧩 JoreNoeAPITemplete
-
-NetCore API 项目模板
-
-[![NuGet](https://img.shields.io/nuget/v/JoreNoeAPITemplete?style=flat-square&logo=nuget&label=NuGet)](https://www.nuget.org/packages/JoreNoeAPITemplete)
-[![Downloads](https://img.shields.io/nuget/dt/JoreNoeAPITemplete?style=flat-square&label=Downloads)](https://www.nuget.org/packages/JoreNoeAPITemplete)
-
-💻 [**查看源码 →**](https://github.com/JoraNoe/JoreNoe)
-
-</td>
-<td width="33%" valign="top">
-
-### 🌐 JoreNoe 在线工具站
-
-我的个人在线工具网站
-
-[![在线访问](https://img.shields.io/badge/在线访问-0EA5E9?style=flat-square&logo=githubpages&logoColor=white)](https://joranoe.github.io/JorenoeTools.io)
-
-✨ [**立即体验 →**](https://joranoe.github.io/JorenoeTools.io)
-
-</td>
+<td width="12%" align="center"><h1>🧰</h1></td>
+<td width="60%"><b>JoreNoe</b><br/>个人 .NET Core 开发工具包<br/><br/><a href="https://www.nuget.org/packages/JoreNoe/"><img src="https://img.shields.io/nuget/v/JoreNoe?style=flat-square&logo=nuget&label=NuGet&color=8B5CF6" alt="NuGet 版本" /></a> <a href="https://www.nuget.org/packages/JoreNoe/"><img src="https://img.shields.io/nuget/dt/JoreNoe?style=flat-square&label=Downloads&color=0EA5E9" alt="下载量" /></a></td>
+<td width="28%" align="center"><a href="https://www.nuget.org/packages/JoreNoe/"><img src="https://img.shields.io/badge/NuGet-8B5CF6?style=for-the-badge&logo=nuget&logoColor=white" alt="NuGet" /></a><br/><a href="https://jorenoe.gitbook.io/jorenoe-docs"><img src="https://img.shields.io/badge/使用文档-3884FF?style=for-the-badge&logo=gitbook&logoColor=white" alt="使用文档" /></a></td>
+</tr>
+<tr>
+<td width="12%" align="center"><h1>🧩</h1></td>
+<td width="60%"><b>JoreNoeAPITemplete</b><br/>NetCore API 项目模板<br/><br/><a href="https://www.nuget.org/packages/JoreNoeAPITemplete/"><img src="https://img.shields.io/nuget/v/JoreNoeAPITemplete?style=flat-square&logo=nuget&label=NuGet&color=8B5CF6" alt="NuGet 版本" /></a> <a href="https://www.nuget.org/packages/JoreNoeAPITemplete/"><img src="https://img.shields.io/nuget/dt/JoreNoeAPITemplete?style=flat-square&label=Downloads&color=0EA5E9" alt="下载量" /></a></td>
+<td width="28%" align="center"><a href="https://www.nuget.org/packages/JoreNoeAPITemplete"><img src="https://img.shields.io/badge/NuGet-8B5CF6?style=for-the-badge&logo=nuget&logoColor=white" alt="NuGet" /></a><br/><a href="https://github.com/JoraNoe/JoreNoe"><img src="https://img.shields.io/badge/查看源码-24292F?style=for-the-badge&logo=github&logoColor=white" alt="查看源码" /></a></td>
+</tr>
+<tr>
+<td width="12%" align="center"><h1>🌐</h1></td>
+<td width="60%"><b>JoreNoe 在线工具站</b><br/>我的个人在线工具网站，打开浏览器即可访问</td>
+<td width="28%" align="center"><a href="https://joranoe.github.io/JorenoeTools.io"><img src="https://img.shields.io/badge/立即体验-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="立即体验" /></a></td>
 </tr>
 </table>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1500&color=0EA5E9&vCenter=true&width=500&lines=%F0%9F%9B%A0%EF%B8%8F+%E6%8A%80%E6%9C%AF%E6%A0%88" alt="技术栈" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3" width="100%" alt="" />
+
+<h2 align="center">🛠️ 技术栈</h2>
 
 <div align="center">
 
@@ -90,38 +72,9 @@ NetCore API 项目模板
 
 </div>
 
-## ⏱️ [本周开发统计](https://gist.github.com/JoraNoe/59ead22758ee823e48b558d3cff332f1)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3" width="100%" alt="" />
 
-<!-- code_time starts -->
-
-```text
-C#          16h 45m  █████████░░░░░░░░░░░  46.8%
-JS          13h 59m  ████████░░░░░░░░░░░░  39.1%
-SQL          2h 03m  █░░░░░░░░░░░░░░░░░░░   5.7%
-DotNetCore      43m  ▍░░░░░░░░░░░░░░░░░░░   2.0%
-Redis           41m  ▍░░░░░░░░░░░░░░░░░░░   1.9%
-```
-
-<!-- code_time ends -->
-
-<details>
-<summary>展开查看前端与工具统计</summary>
-
-<!-- code_time starts -->
-
-```text
-UniApp      16h 45m  █████████░░░░░░░░░░░  46.8%
-TS          13h 59m  ████████░░░░░░░░░░░░  39.1%
-Vue          2h 03m  █░░░░░░░░░░░░░░░░░░░   5.7%
-Docker          43m  ▍░░░░░░░░░░░░░░░░░░░   2.0%
-WebPack         41m  ▍░░░░░░░░░░░░░░░░░░░   1.9%
-```
-
-<!-- code_time ends -->
-
-</details>
-
-## 📈 贡献动态
+<h2 align="center">📈 贡献动态</h2>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=JoraNoe&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="JoraNoe's contribution graph" />
 
